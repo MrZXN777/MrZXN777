@@ -1,3 +1,4 @@
+<img width="800" height="450" alt="WormGPT-Banner-Normal" src="https://github.com/user-attachments/assets/4e7f487d-45aa-48d9-9999-524898ddd25d" />
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=38F58F&center=true&vCenter=true&width=520&lines=root%40zxn.lol%3A~%24+whoami;mrzxn+%2F%2F+the+vibe+coder;developer+%26+producer" alt="mrzxn" />
